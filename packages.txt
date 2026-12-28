@@ -1,0 +1,4 @@
+import nltk
+
+nltk.download('punkt_tab', quiet=True)
+nltk.download('stopwords', quiet=True)
